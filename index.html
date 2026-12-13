@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080807">
+  <meta name="description" content="Shreedhar A H — personal portfolio, engineering student and technology enthusiast.">
+  <title>Shreedhar A H — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">SH<span>.</span></div>
+    <p>ENTERING MY WORLD</p>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="sound-gate" id="soundGate" aria-label="Start cinematic portfolio experience">
+    <div class="gate-content">
+      <p class="eyebrow">A PERSONAL FILM BY</p>
+      <div class="gate-name">SHREEDHAR <em>A H.</em></div>
+      <p class="gate-subtitle">BEST EXPERIENCED WITH SOUND</p>
+      <button class="gate-button" id="enterExperience">ENTER EXPERIENCE <span>↗</span></button>
+      <button class="gate-silent" id="enterSilent">ENTER WITHOUT SOUND</button>
+    </div>
+    <div class="gate-footer">AN ORIGINAL PORTFOLIO EXPERIENCE <span>2026</span></div>
+  </div>
+  <audio id="soundtrack" src="soundtrack.mp3" preload="auto"></audio>
+  <button class="sound-toggle" id="soundToggle" aria-label="Pause soundtrack" hidden>Ⅱ <span>SOUND ON</span></button>
+  <div class="sound-progress" id="soundProgress" hidden><span></span></div>
+  <div class="slide-status" id="slideStatus" hidden aria-live="polite"><span id="slideNumber">01 / 06</span><span id="slideMode">AUTO SLIDES ON</span></div>
+
+  <div class="scene-transition" id="sceneTransition" aria-hidden="true"><span>SH.</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Shreedhar home">SH<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#work">Projects</a><a href="#journey">Journey</a>
+    </nav>
+    <a class="header-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
+  </header>
+
+  <main class="film-main">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-film-backdrop" aria-hidden="true">
+        <div class="golden-beam"></div><div class="golden-ring"></div>
+        <div class="film-grain"></div><div class="hero-giant-word">SHREEDHAR</div>
+      </div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE STORY OF SHREEDHAR A H</p>
+        <p class="hero-kicker">CURIOUS BY NATURE. CREATIVE BY CHOICE.</p>
+        <h1>Building<br><em>what's next.</em></h1>
+        <p class="hero-intro">I'm Shreedhar — an engineering student exploring technology, creativity and the possibilities of AI.</p>
+        <div class="hero-actions">
+          <a class="button-gold" href="#work">EXPLORE MY WORK <span>↗</span></a>
+          <a class="quiet-link" href="#about">DISCOVER MY STORY <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>ENGINEERING STUDENT</span><i></i><span>INDIA</span></div>
+      </div>
+
+      <div class="portrait-wrap reveal">
+        <div class="portrait-frame">
+          <div class="portrait-number">01 / PORTRAIT</div>
+          <img src="images/shreedhar.jpg" alt="Portrait of Shreedhar A H">
+          <div class="portrait-shade"></div>
+          <div class="portrait-caption"><span>SHREEDHAR A H</span><span>PERSONAL PORTFOLIO</span></div>
+        </div>
+        <div class="portrait-orbit orbit-one"></div>
+        <div class="portrait-orbit orbit-two"></div>
+        <span class="side-note">A WORK IN PROGRESS — ALWAYS</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      <div class="hero-index">01 <b>—</b> 05</div>
+    </section>
+
+    <section class="film-interlude reveal interlude-letgo" aria-label="Cinematic chapter">
+      <div class="interlude-light"></div><p class="interlude-overline">A NEW CHAPTER BEGINS</p>
+      <h2>LET GO<span>.</span></h2><p class="interlude-sub">OF WHAT HOLDS YOU BACK.</p>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="section-top reveal"><span>01 — ABOUT</span><span>THE PERSON BEHIND THE IDEAS</span></div>
+      <div class="about-layout">
+        <h2 class="section-title reveal">A mind full<br>of <em>possibilities.</em></h2>
+        <div class="about-copy reveal">
+          <p class="lead">Hello, I'm <strong>Shreedhar A H</strong>.</p>
+          <p>I'm an engineering student with a growing interest in Artificial Intelligence, Machine Learning and software development. I enjoy exploring ideas, learning new tools and turning concepts into practical projects.</p>
+          <p>This portfolio is a snapshot of my journey — what I'm learning, what I'm building and where curiosity takes me next.</p>
+          <a class="underlined-link" href="#contact">LET'S MAKE SOMETHING MEANINGFUL <span>↗</span></a>
+        </div>
+      </div>
+      <div class="about-portrait reveal"><img src="images/shreedhar.jpg" alt="Shreedhar A H — portrait"><span>SHREEDHAR A H <i>— THE JOURNEY CONTINUES</i></span></div>
+      <div class="quote-strip reveal"><span>“</span><p>Stay curious. Keep building. Let the work speak.</p><span>”</span></div>
+    </section>
+
+    <section class="skills section-wrap section-pad" id="skills">
+      <div class="section-top reveal"><span>02 — TOOLKIT</span><span>ALWAYS LEARNING</span></div>
+      <div class="section-heading reveal"><h2 class="section-title">The tools of<br><em>my craft.</em></h2><p>Technologies and strengths I'm developing as I grow.</p></div>
+      <div class="skill-list">
+        <article class="skill reveal"><span>01</span><h3>HTML & CSS</h3><p>Web structure and visual experiences</p><b>↗</b></article>
+        <article class="skill reveal"><span>02</span><h3>JavaScript</h3><p>Interactive front-end development</p><b>↗</b></article>
+        <article class="skill reveal"><span>03</span><h3>Java</h3><p>Programming and object-oriented concepts</p><b>↗</b></article>
+        <article class="skill reveal"><span>04</span><h3>Python</h3><p>Programming and experimentation</p><b>↗</b></article>
+        <article class="skill reveal"><span>05</span><h3>AI & Machine Learning</h3><p>Exploring intelligent systems</p><b>↗</b></article>
+        <article class="skill reveal"><span>06</span><h3>Creative Problem Solving</h3><p>Ideas, teamwork and innovation</p><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="film-interlude reveal interlude-rise" aria-label="Cinematic chapter">
+      <div class="interlude-light"></div><p class="interlude-overline">DREAM IT. BUILD IT.</p>
+      <h2>RISE<span>.</span></h2><p class="interlude-sub">EVERY FALL NEEDS A WAY OUT.</p>
+    </section>
+
+    <section class="work section-wrap section-pad" id="work">
+      <div class="section-top reveal"><span>03 — SELECTED PROJECTS</span><span>IDEAS TAKING SHAPE</span></div>
+      <div class="section-heading reveal"><h2 class="section-title">A little of<br><em>what I create.</em></h2><p>Selected concepts and projects from my learning journey.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-art shop"><span class="project-count">PROJECT 01</span><div class="art-symbol">S<span>.</span></div><span class="art-label">SHOPPING EXPERIENCE</span></div>
+          <div class="project-details"><div><p class="project-type">WEB APPLICATION · JAVA</p><h3>ShopEasy</h3><p>An online shopping cart web application focused on a clear and convenient shopping experience.</p></div><span class="project-arrow">↗</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art health"><span class="project-count">PROJECT 02</span><div class="art-symbol">H<span>+</span></div><span class="art-label">CONNECTED CARE</span></div>
+          <div class="project-details"><div><p class="project-type">AI · HEALTHCARE CONCEPT</p><h3>HealthCrisis AI</h3><p>A healthcare crisis coordination concept exploring resource visibility and smarter emergency response.</p></div><span class="project-arrow">↗</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art jarvis"><span class="project-count">PROJECT 03</span><div class="art-symbol">J<span>.</span></div><span class="art-label">PERSONAL AI ASSISTANT</span></div>
+          <div class="project-details"><div><p class="project-type">AI · VOICE ASSISTANT</p><h3>JARVIS AI</h3><p>A personal assistant project exploring voice interaction and AI-powered responses.</p></div><span class="project-arrow">↗</span></div>
+        </article>
+      </div>
+      <p class="project-note">Project descriptions are introductory summaries. Add your live demos and GitHub links when ready.</p>
+    </section>
+
+    <section class="journey section-wrap section-pad" id="journey">
+      <div class="section-top reveal"><span>04 — THE JOURNEY</span><span>LEARNING THROUGH EXPERIENCE</span></div>
+      <h2 class="section-title reveal">Every step<br>shapes the <em>story.</em></h2>
+      <div class="timeline">
+        <article class="timeline-row reveal"><span class="timeline-date">2026</span><div><p class="timeline-tag">INNOVATION</p><h3>IDEATHON 2.0</h3><p>Shortlisted for Round 2 with a healthcare innovation concept.</p></div><span class="timeline-mark">01</span></article>
+        <article class="timeline-row reveal"><span class="timeline-date">2026</span><div><p class="timeline-tag">CHALLENGE</p><h3>AWS Innovation Challenge</h3><p>Exploring technology-driven approaches to healthcare crisis coordination.</p></div><span class="timeline-mark">02</span></article>
+        <article class="timeline-row reveal"><span class="timeline-date">ONGOING</span><div><p class="timeline-tag">GROWTH</p><h3>Engineering & AI/ML</h3><p>Building programming foundations and learning through projects.</p></div><span class="timeline-mark">03</span></article>
+      </div>
+    </section>
+
+    <section class="film-interlude reveal interlude-next" aria-label="Cinematic chapter">
+      <div class="portal-ring"><div class="portal-core"></div></div>
+      <p class="interlude-overline">THE FUTURE IS NOT GIVEN</p>
+      <h2>MAKE<br><em>YOUR MOVE.</em></h2>
+      <p class="interlude-sub">THIS IS WHERE MY STORY CONTINUES.</p>
+    </section>
+
+    <section class="contact section-wrap section-pad" id="contact">
+      <div class="contact-glow"></div>
+      <div class="section-top reveal"><span>05 — WHAT'S NEXT?</span><span>THE NEXT CHAPTER STARTS HERE</span></div>
+      <div class="contact-content reveal">
+        <p class="eyebrow">HAVE AN IDEA?</p>
+        <h2>Let's create<br><em>something great.</em></h2>
+        <p>Open to learning, collaboration and exciting opportunities.</p>
+        <a class="button-gold" href="mailto:shreedharhalageri007@gmail.com">EMAIL ME <span>↗</span></a>
+        <div class="contact-details">
+          <a href="tel:+917337614911"><span>PHONE</span> +91 73376 14911</a>
+          <a href="mailto:shreedharhalageri007@gmail.com"><span>EMAIL</span> shreedharhalageri007@gmail.com</a>
+        </div>
+      </div>
+      <div class="social-row reveal">
+        <a href="https://www.linkedin.com/in/shreedhar-arunkumar-halageri-bb9153403/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+        <a href="https://github.com/shreedharhalageri509-byte" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://www.instagram.com/shreedhar_a_h/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home">SH<span>.</span></a><p>© <span id="year"></span> SHREEDHAR A H. MADE WITH INTENTION.</p><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
